@@ -1,3 +1,13 @@
 <resources>
-    <string name="app_name">rezerwacja</string>
+    <string name="app_name">Rezerwacja</string>
+    <string name="hint_name">Imię i nazwisko</string>
+    <string name="hint_date">Data wizyty (DD-MM-YYYY)</string>
+    <string name="checkbox_vip">Usługa VIP</string>
+    <string name="btn_next">Podsumowanie</string>
+    <string name="btn_confirm">✅ Potwierdź</string>
+    <string name="btn_cancel">❌ Anuluj</string>
+    <string name="error_empty">Pola nie mogą być puste!</string>
+    <string name="toast_ok">Rezerwacja potwierdzona!</string>
+    <string name="toast_canceled">Rezerwacja anulowana.</string>
+    <string name="summary_title">Podsumowanie rezerwacji</string>
 </resources>
